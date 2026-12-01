@@ -1,6 +1,9 @@
 -- buryTheDead: move friends that have been offline for a long time into a
 -- separate group, and move them back out once they connect again.
--- !!! with many friends this may cause a short GUI lag !!!
+--
+-- Click Run now and then, or let a timer run it (e.g. once a day).
+-- Access: changes friend groups, so approve it as "Write" first.
+-- With many friends, a run may make the GUI lag briefly.
 
 -- name of the group for long-offline friends
 local groupName = "Graveyard"
